@@ -4,11 +4,10 @@ sections:
   - section_id: hero
     component: hero_block.html
     type: heroblock
-    title: Hero Section
+    title: Y8
     image: images/5.jpg
     content: >-
-      This section can contain a subtitle or tagline. The recommended length is
-      one to three sentences, but can be changed as you prefer.
+      We are building the future of human potentiality. Join us on our journey, our journey to change life for good.  
     actions:
       - label: Get Started
         url: docs/index.html

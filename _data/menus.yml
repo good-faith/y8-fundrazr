@@ -5,5 +5,9 @@ main:
     weight: 5
   - identifier: github
     title: GitHub
-    url: 'https://github.com/'
+    url: 'https://github.com/good-faith'
     weight: 6
+  - identifier: dev
+    title: Dev Portal
+    url: 'https://portal-goodfaithparadigceb326.kong-cloud.com/default'
+    weitght: 5
