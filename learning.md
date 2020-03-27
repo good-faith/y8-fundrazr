@@ -1,5 +1,5 @@
 ---
-title: Overview
+title: Learning
 subtitle: An optional subtitle
 img_path: images/5.jpg
 sections:
@@ -14,6 +14,6 @@ sections:
 menus:
   layouts:
     weight: 1
-    title: Overview
-layout: overview
+    title: Learning
+layout: learning
 ---

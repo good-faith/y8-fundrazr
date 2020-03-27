@@ -56,13 +56,13 @@ sections:
           Our APIs are created with advanced functionality to help you and/or your organization optimize decesion making, that's why our APIs aren't just another run of the mill service. 
         actions:
           - label: Learn More
-            url: /overview.html
+            url: /learning
       - title: Showcase
         content: >-
           See some of the awesome applications built with our APIs. No matter what industry or service our APIs are leveraged for, they are designed for the most astute professionals in their field. 
         actions:
           - label: Learn More
-            url: /showcase.html
+            url: /showcase
   - section_id: cta
     component: cta_block.html
     type: ctablock

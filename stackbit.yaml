@@ -325,11 +325,11 @@ models:
         name: menus
         label: Blog Menus
         description: Which menus should this page show up in
-  overview:
+  learning:
     type: page
-    label: Overview
-    template: overview
-    file: overview.md
+    label: Learning
+    template: learning
+    file: learning.md
     hideContent: true
     singleInstance: true
     fields:
