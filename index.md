@@ -49,43 +49,37 @@ sections:
     component: features_block.html
     type: featuresblock
     title: Turorials
-    subtitle: An optional subtitle of the section
+    subtitle: Learn how to use our services
     featureslist:
-      - title: Overview
+      - title: Learning
         content: >-
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nisl
-          ligula, cursus id molestie vel, maximus aliquet risus. Vivamus in nibh
-          fringilla, fringilla tortor at, pulvinar orci.
+          Our APIs are created with advanced functionality to help you and/or your organization optimize decesion making, that's why our APIs aren't just another run of the mill service. 
         actions:
           - label: Learn More
             url: /overview.html
       - title: Showcase
         content: >-
-          Donec lobortis velit sed suscipit lobortis. Ut non quam metus. Nullam
-          a maximus mi. Quisque justo nunc, sollicitudin euismod euismod at,
-          tincidunt ut tellus. Vivamus rhoncus mattis varius.
+          See some of the awesome applications built with our APIs. No matter what industry or service our APIs are leveraged for, they are designed for the most astute professionals in their field. 
         actions:
           - label: Learn More
             url: /showcase.html
   - section_id: cta
     component: cta_block.html
     type: ctablock
-    title: The Title of The Call to Action Block
-    subtitle: This is an optional description for the call to action block.
+    title: We Use Our Own APIs  
+    subtitle: You don't have to be technically inclinded to enjoy all the benefits, get started with our apps.
     actions:
       - label: Get Started
-        url: /docs/getting-started/installation.html
+        url: 'https://y8services.z22.web.core.windows.net/'
   - section_id: text-no-img
     component: content_block.html
     type: contentblock
-    title: A Section Without Image
+    title: Y8 Enterprises
     content: >-
-      Nam pulvinar ante eu ultricies volutpat. Sed nulla nibh, dapibus sit amet
-      cursus quis, fringilla nec sapien. Vestibulum imperdiet nunc bibendum
-      consectetur lobortis.
-    actions:
-      - label: Get Started
-        url: /docs/getting-started/installation.html
+      The future is today, one day at a time. Mixed reality experiences will enrichen how we interact with our data. Build with us today. Build the future of tomorrow.
+    # actions:
+    #   - label: Get Started
+    #     url: /docs/getting-started/installation.html
 menus:
   main:
     weight: 1
