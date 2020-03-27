@@ -17,24 +17,19 @@ sections:
     featureslist:
       - title: Documentation
         content: >-
-          Donec lobortis velit sed suscipit lobortis. Ut non quam metus. Nullam
-          a maximus mi. Quisque justo nunc, sollicitudin euismod euismod at,
-          tincidunt ut tellus. Vivamus rhoncus mattis varius.
+          Y8 is currently developing an assortment of mixed reality APIs. Our objective is to be the de-facto API provider for several horizontal sectors and markets.
         actions:
           - label: Get Started
             url: docs/index.html
       - title: Blog
         content: >-
-          Vestibulum a nunc ut eros condimentum posuere. Nullam dapibus quis
-          nunc non interdum. Pellentesque tortor ligula, gravida ac commodo eu.
+          Stay upto date as we continiously make progress. Whether it's adding new partners or releasing new products and services, we'll keep you informed.   
         actions:
           - label: View Posts
             url: blog/index.html
-      - title: Style Guides
+      - title: Tutorials
         content: >-
-          Donec lobortis velit sed suscipit lobortis. Ut non quam metus. Nullam
-          a maximus mi. Quisque justo nunc, sollicitudin euismod euismod at,
-          tincidunt ut tellus. Vivamus rhoncus mattis varius.
+          Onboarding with us is easy. Following our tutorials will get you up to speed in no time quick. Your success is our success.
         actions:
           - label: Learn More
             url: /style-guide.html
@@ -55,7 +50,7 @@ sections:
   - section_id: features-two-col
     component: features_block.html
     type: featuresblock
-    title: Sample Layouts
+    title: Turorials
     subtitle: An optional subtitle of the section
     featureslist:
       - title: Overview
