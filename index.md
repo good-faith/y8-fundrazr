@@ -37,16 +37,14 @@ sections:
     component: content_block.html
     type: contentblock
     image: images/10.jpg
-    title: A Section With An Image
+    title: Now Is The Best Time Ever
     content: >-
-      Nam pulvinar ante eu ultricies volutpat. Sed nulla nibh, dapibus sit amet
-      cursus quis, fringilla nec sapien. Vestibulum imperdiet nunc bibendum
-      consectetur lobortis.
+      Get signed up and register your application on the developer portal. For bug reports or suggestions please visit out github page. 
     actions:
-      - label: View Demo
-        url: /docs/getting-started/index.html
-      - label: Get Started
-        url: /docs/getting-started/index.html
+      - label: Dev Portal
+        url: 'https://portal-goodfaithparadigceb326.kong-cloud.com/default'
+      - label: Github
+        url: 'https://github.com/good-faith'
   - section_id: features-two-col
     component: features_block.html
     type: featuresblock
